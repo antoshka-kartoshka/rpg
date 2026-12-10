@@ -1,0 +1,18 @@
+[
+  {"id":"root_guardian","name":"Корневой страж","sprite":"boss","hp":420,"atk":14,"def":5,"mdef":4,"speed":22,"xp":300,"gold":[120,160],
+   "body":{"w":34,"h":22},"weak":{"fire":1.35},"resist":{"earth":0.5,"water":0.8,"dark":0.6},
+   "ai":{"aggro":220,"kind":"boss"},
+   "phases":[
+     {"at":1.0,"attacks":["slam","seeds","swipe"],"cooldown":2.4,"speed":22},
+     {"at":0.5,"attacks":["slam3","seeds","summon","swipe"],"cooldown":1.7,"speed":32,"enrage":true}
+   ],
+   "attacks":{
+     "slam":{"telegraph":1.0,"radius":46,"damage":20,"kind":"aoe"},
+     "slam3":{"telegraph":0.85,"radius":42,"damage":16,"kind":"aoe3"},
+     "seeds":{"telegraph":0.6,"count":7,"damage":9,"kind":"radial","proj":"seed","projSpeed":105},
+     "swipe":{"telegraph":0.45,"range":44,"arc":1.6,"damage":14,"kind":"melee","knockback":120},
+     "summon":{"telegraph":1.2,"kind":"summon","spawn":"thorn_spirit","count":2}
+   },
+   "desc":"Хранитель нижних катакомб, проросший сквозь камень после появления разлома. Его атаки читаемы: земля вздрагивает перед ударом.",
+   "uniqueDrop":"grove_heart"}
+]

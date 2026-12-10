@@ -1,0 +1,19 @@
+{
+  "manaRegen": 0.9, "hpRegen": 0.35, "combatTimeout": 5,
+  "dodge": {"cd": 1.1, "dur": 0.28, "iframes": 0.35, "mult": 2.6},
+  "melee": {"cd": 0.45, "range": 34, "arc": 1.9},
+  "potionCd": 1.0,
+  "dropMagnet": 42, "pickupRange": 15,
+  "respawnHpPct": 0.6, "deathGoldLossPct": 0.05,
+  "maxActiveEnemies": 14,
+  "gameMinutesPerSecond": 1,
+  "autosaveInterval": 45,
+  "sellPricePct": 0.4,
+  "critMult": 1.6,
+  "buffTick": 1,
+  "poisonTick": 1,
+  "enemyRespawn": {"forest": 90, "dungeon": 0},
+  "examTime": 45, "examHits": 6,
+  "trapDamage": 8,
+  "nodeRespawn": 120
+}

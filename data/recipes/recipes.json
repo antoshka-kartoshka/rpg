@@ -1,0 +1,6 @@
+[
+  {"id":"potion_hp_small","name":"Малое зелье здоровья","result":"potion_hp_small","qty":1,"components":[{"itemId":"magic_herb","qty":2}],"desc":"Два светолиста, растолочь в ступе, настоять на родниковой воде.","knowledge":{"alchemy":0}},
+  {"id":"antidote","name":"Противоядие","result":"antidote","qty":1,"components":[{"itemId":"magic_herb","qty":1},{"itemId":"slime_gel","qty":1}],"desc":"Слизь связывает яд, светолист выводит его. Нерис учит этому после первой просьбы.","knowledge":{"alchemy":1}},
+  {"id":"potion_mp_small","name":"Малое зелье маны","result":"potion_mp_small","qty":2,"components":[{"itemId":"magic_herb","qty":1},{"itemId":"mana_crystal","qty":1}],"desc":"Кристалл маны растворяют в настое светолиста. Выходит сразу две порции.","knowledge":{"alchemy":2}},
+  {"id":"elixir_atk","name":"Усилитель атаки","result":"elixir_atk","qty":1,"components":[{"itemId":"thorn_shard","qty":2},{"itemId":"wolf_fang","qty":1}],"desc":"Шип и клык: злость леса, бутилированная Нерис.","knowledge":{"alchemy":3}}
+]

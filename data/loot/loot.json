@@ -1,0 +1,7 @@
+[
+  {"id":"forest_slime","gold":[2,5],"entries":[{"itemId":"slime_gel","chance":0.6,"qty":[1,1]},{"itemId":"magic_herb","chance":0.12,"qty":[1,1]}]},
+  {"id":"forest_wolf","gold":[3,7],"entries":[{"itemId":"wolf_fang","chance":0.45,"qty":[1,1]},{"itemId":"potion_hp_small","chance":0.08,"qty":[1,1]}]},
+  {"id":"thorn_spirit","gold":[4,8],"entries":[{"itemId":"thorn_shard","chance":0.5,"qty":[1,1]},{"itemId":"mana_crystal","chance":0.1,"qty":[1,1]},{"itemId":"moonpetal","chance":0.05,"qty":[1,1]}]},
+  {"id":"skeleton_seeker","gold":[5,10],"entries":[{"itemId":"bone_fragment","chance":0.55,"qty":[1,2]},{"itemId":"mana_crystal","chance":0.12,"qty":[1,1]},{"itemId":"ancient_coin","chance":0.06,"qty":[1,1]}]},
+  {"id":"root_guardian","gold":[120,160],"entries":[{"itemId":"grove_heart","chance":1,"qty":[1,1]},{"itemId":"root_heart","chance":1,"qty":[1,1]},{"itemId":"star_fragment","chance":0.5,"qty":[1,1]}]}
+]

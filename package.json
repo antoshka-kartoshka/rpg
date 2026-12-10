@@ -1,0 +1,22 @@
+{
+  "name": "anime-fantasy-rpg",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "ANIME FANTASY RPG — оригинальная 2D anime-fantasy RPG о мире Эйларии (Phaser 4 + Vite)",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "maps": "node tools/build_maps.mjs",
+    "test": "node --test tests/",
+    "test:browser": "node tests/browser/smoke.mjs"
+  },
+  "dependencies": {
+    "phaser": "^4.3.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2",
+    "vite": "^6.3.5"
+  }
+}

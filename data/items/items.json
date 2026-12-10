@@ -1,0 +1,33 @@
+[
+  {"id":"potion_hp_small","name":"Малое зелье здоровья","category":"potion","rarity":0,"icon":"potion_red","price":25,"desc":"Восстанавливает 40 здоровья. Пахнет земляникой и чем-то неуловимо магическим.","effect":{"hp":40},"stack":20},
+  {"id":"potion_hp_mid","name":"Среднее зелье здоровья","category":"potion","rarity":1,"icon":"potion_crimson","price":70,"desc":"Восстанавливает 100 здоровья. Густое, как сироп, и тёплое на вкус.","effect":{"hp":100},"stack":20},
+  {"id":"potion_mp_small","name":"Малое зелье маны","category":"potion","rarity":0,"icon":"potion_blue","price":20,"desc":"Восстанавливает 30 маны. Прохладное, с искрящимся осадком.","effect":{"mp":30},"stack":20},
+  {"id":"antidote","name":"Противоядие","category":"potion","rarity":0,"icon":"potion_green","price":30,"desc":"Снимает отравление и лечит 10 здоровья. Горькое — значит, работает.","effect":{"hp":10,"cure":"poison"},"stack":20},
+  {"id":"elixir_atk","name":"Усилитель атаки","category":"potion","rarity":1,"icon":"potion_orange","price":60,"desc":"+6 к атаке и магической атаке на 60 секунд. Нерис называет его «жидкой решимостью».","effect":{"buff":{"id":"atk_up","atk":6,"matk":6,"dur":60}},"stack":10},
+  {"id":"elixir_def","name":"Защитный эликсир","category":"potion","rarity":1,"icon":"potion_steel","price":60,"desc":"+6 к защите и магической защите на 60 секунд. Кожа будто покрывается невидимой бронёй.","effect":{"buff":{"id":"def_up","def":6,"mdef":6,"dur":60}},"stack":10},
+
+  {"id":"magic_herb","name":"Светолист","category":"material","rarity":0,"icon":"herb","price":12,"desc":"Трава с мерцающими прожилками. Растёт на опушках Шепчущего леса и впитывает остаточную магию.","stack":99},
+  {"id":"slime_gel","name":"Слизь лесного слизня","category":"material","rarity":0,"icon":"gel","price":8,"desc":"Упругий сгусток. Алхимики ценят его как основу для мазей.","stack":99},
+  {"id":"wolf_fang","name":"Клык лесного волка","category":"material","rarity":1,"icon":"fang","price":18,"desc":"Острый, чуть изогнутый клык. Хорош для амулетов и наконечников.","stack":99},
+  {"id":"thorn_shard","name":"Шип духа","category":"material","rarity":1,"icon":"shard","price":22,"desc":"Кристаллизованный шип шипастого духа. Покалывает даже сквозь перчатки.","stack":99},
+  {"id":"bone_fragment","name":"Древняя кость","category":"material","rarity":0,"icon":"bone","price":10,"desc":"Фрагмент кости искателя из катакомб. На ней вырезаны стёртые руны.","stack":99},
+  {"id":"mana_crystal","name":"Кристалл маны","category":"material","rarity":2,"icon":"crystal","price":45,"desc":"Сгусток чистой маны, выросший в глубинах катакомб. Тихо гудит в ладони.","stack":99},
+  {"id":"root_heart","name":"Сердцевина корня","category":"material","rarity":3,"icon":"crystal_violet","price":120,"desc":"Живая древесина Корневого стража. Пульсирует в такт чему-то глубоко под землёй.","stack":99},
+  {"id":"moonpetal","name":"Лунный лепесток","category":"material","rarity":2,"icon":"flower","price":60,"desc":"Цветок, раскрывающийся только в полнолуние. Говорят, он помнит свет звёзд.","stack":99},
+  {"id":"ancient_coin","name":"Монета старого чекана","category":"artifact","rarity":2,"icon":"coin","price":80,"desc":"Монета королевства, которого нет на современных картах. Коллекционеры дорого заплатят.","stack":99},
+  {"id":"star_fragment","name":"Осколок звезды","category":"material","rarity":3,"icon":"star","price":150,"desc":"Крошечный осколок чего-то неземного. Светится ровным холодным светом.","stack":99},
+
+  {"id":"novice_wand","name":"Палочка новичка","category":"weapon","rarity":0,"icon":"wand","price":60,"slot":"weapon","desc":"Простая палочка из ясеня с искрой огня на конце. Выдают на первом курсе.","stats":{"matk":4,"atk":1}},
+  {"id":"apprentice_staff","name":"Посох подмастерья","category":"weapon","rarity":1,"icon":"staff","price":140,"slot":"weapon","desc":"Посох с аметистовым набалдашником. Усиливает поток маны.","stats":{"matk":8,"mp":10}},
+  {"id":"iron_sword","name":"Железный меч","category":"weapon","rarity":1,"icon":"sword","price":120,"slot":"weapon","desc":"Надёжный клинок работы Борина. Без изысков, зато рубит.","stats":{"atk":8,"crit":2}},
+  {"id":"ember_focus","name":"Фокус углей","category":"focus","rarity":2,"icon":"orb","price":150,"slot":"focus","desc":"Сфера с вечным огоньком внутри. Откликнулась бы не на каждую руку…","stats":{"matk":6,"crit":4}},
+  {"id":"cloth_robe","name":"Мантия ученика","category":"armor","rarity":0,"icon":"robe","price":70,"slot":"armor","desc":"Мантия Академии Астра. Ткань зачарована от влаги и искр.","stats":{"def":2,"mdef":3,"mp":5}},
+  {"id":"leather_vest","name":"Кожаный жилет","category":"armor","rarity":1,"icon":"vest","price":90,"slot":"armor","desc":"Жилет гильдейского образца. Пережил не одну вылазку в лес.","stats":{"def":5,"hp":10}},
+  {"id":"student_boots","name":"Ботинки студента","category":"armor","rarity":0,"icon":"boots","price":50,"slot":"boots","desc":"Крепкие ботинки для беготни между аудиториями и тренировками.","stats":{"spd":6,"def":1}},
+  {"id":"guardian_charm","name":"Оберег стража","category":"accessory","rarity":2,"icon":"charm","price":200,"slot":"accessory","desc":"Амулет гильдии. Говорят, отводит первый удар в бою.","stats":{"def":3,"mdef":3,"luck":3}},
+  {"id":"grove_heart","name":"Сердце Рощи","category":"accessory","rarity":4,"icon":"heart","price":500,"slot":"accessory","desc":"Уникальная награда за победу над Корневым стражем. Тёплое, живое, дышит вместе с владельцем. Что-то внутри него откликается на вашу особенность.","stats":{"hp":25,"mp":15,"matk":5,"luck":5},"unique":true},
+
+  {"id":"expedition_note","name":"Записки экспедиции","category":"quest","rarity":1,"icon":"note","price":0,"desc":"«…третий день. Корни проросли сквозь стены катакомб. Оно смотрит на нас. Если кто-то найдёт это — не спускайтесь без света…»","stack":1,"noSell":true},
+  {"id":"rift_shard","name":"Осколок разлома","category":"quest","rarity":2,"icon":"crystal_violet","price":0,"desc":"Фрагмент странного разлома в лесу. Он тёплый — и почему-то тянется к вам.","stack":1,"noSell":true},
+  {"id":"library_tome","name":"Потерянный том Селин","category":"quest","rarity":1,"icon":"book_green","price":0,"desc":"«О природе разломов», авторство стёрто. Библиотекарша будет счастлива.","stack":1,"noSell":true}
+]

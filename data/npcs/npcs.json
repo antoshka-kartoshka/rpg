@@ -1,0 +1,580 @@
+[
+  {
+    "id": "mira",
+    "name": "Мира Вейл",
+    "role": "student",
+    "roleRu": "Студентка Академии",
+    "look": "mira",
+    "dialogueId": "mira_main",
+    "relationshipEnabled": true,
+    "desc": "Рыжеволосая студентка второго курса. Первой встречает новичков — по собственной инициативе.",
+    "schedule": [
+      {
+        "phase": "morning",
+        "map": "academy_hall",
+        "x": 16,
+        "y": 12
+      },
+      {
+        "phase": "day",
+        "map": "lumen_plaza",
+        "x": 25,
+        "y": 19
+      },
+      {
+        "phase": "evening",
+        "map": "academy_hall",
+        "x": 5,
+        "y": 16
+      },
+      {
+        "phase": "night",
+        "map": "academy_hall",
+        "x": 5,
+        "y": 16
+      }
+    ]
+  },
+  {
+    "id": "elara",
+    "name": "Профессор Элара Вейн",
+    "role": "teacher",
+    "roleRu": "Преподаватель стихий",
+    "look": "elara",
+    "dialogueId": "elara_main",
+    "relationshipEnabled": true,
+    "desc": "Преподаватель элементальной магии. Строга, справедлива и замечает больше, чем говорит.",
+    "schedule": [
+      {
+        "phase": "morning",
+        "map": "academy_hall",
+        "x": 6,
+        "y": 5
+      },
+      {
+        "phase": "day",
+        "map": "academy_hall",
+        "x": 6,
+        "y": 5
+      },
+      {
+        "phase": "evening",
+        "map": "academy_hall",
+        "x": 22,
+        "y": 7
+      },
+      {
+        "phase": "night",
+        "map": "academy_hall",
+        "x": 22,
+        "y": 7
+      }
+    ]
+  },
+  {
+    "id": "arden",
+    "name": "Ректор Арден",
+    "role": "teacher",
+    "roleRu": "Ректор Академии",
+    "look": "arden",
+    "dialogueId": "arden_main",
+    "relationshipEnabled": true,
+    "desc": "Руководитель Академии Астра. Изучает разломы дольше, чем кто-либо в городе.",
+    "schedule": [
+      {
+        "phase": "morning",
+        "map": "academy_hall",
+        "x": 14,
+        "y": 4
+      },
+      {
+        "phase": "day",
+        "map": "academy_hall",
+        "x": 14,
+        "y": 4
+      },
+      {
+        "phase": "evening",
+        "map": "academy_hall",
+        "x": 14,
+        "y": 4
+      },
+      {
+        "phase": "night",
+        "map": "academy_hall",
+        "x": 14,
+        "y": 4
+      }
+    ]
+  },
+  {
+    "id": "roderick",
+    "name": "Родерик Валь",
+    "role": "guildmaster",
+    "roleRu": "Глава гильдии",
+    "look": "roderick",
+    "dialogueId": "roderick_main",
+    "relationshipEnabled": true,
+    "desc": "Бывший приключенец ранга A. Шрам через бровь — память о встрече, о которой он не рассказывает.",
+    "schedule": [
+      {
+        "phase": "morning",
+        "map": "guild_hall",
+        "x": 5,
+        "y": 3
+      },
+      {
+        "phase": "day",
+        "map": "guild_hall",
+        "x": 5,
+        "y": 3
+      },
+      {
+        "phase": "evening",
+        "map": "guild_hall",
+        "x": 5,
+        "y": 3
+      },
+      {
+        "phase": "night",
+        "map": "guild_hall",
+        "x": 5,
+        "y": 3
+      }
+    ]
+  },
+  {
+    "id": "neris",
+    "name": "Нерис",
+    "role": "merchant",
+    "roleRu": "Алхимик",
+    "look": "neris",
+    "dialogueId": "neris_main",
+    "relationshipEnabled": true,
+    "desc": "Владелица лавки зелий. Варит, пробует, снова варит. Её противоядия спасли половину гильдии.",
+    "schedule": [
+      {
+        "phase": "morning",
+        "map": "neris_shop",
+        "x": 6,
+        "y": 3
+      },
+      {
+        "phase": "day",
+        "map": "neris_shop",
+        "x": 6,
+        "y": 3
+      },
+      {
+        "phase": "evening",
+        "map": "neris_shop",
+        "x": 6,
+        "y": 3
+      },
+      {
+        "phase": "night",
+        "map": "neris_shop",
+        "x": 6,
+        "y": 3
+      }
+    ]
+  },
+  {
+    "id": "borin",
+    "name": "Борин",
+    "role": "merchant",
+    "roleRu": "Кузнец",
+    "look": "borin",
+    "dialogueId": "borin_main",
+    "relationshipEnabled": true,
+    "desc": "Кузнец с руками как наковальни. Ворчит на всех, но клинки его не ломаются.",
+    "schedule": [
+      {
+        "phase": "morning",
+        "map": "borin_smith",
+        "x": 6,
+        "y": 4
+      },
+      {
+        "phase": "day",
+        "map": "borin_smith",
+        "x": 6,
+        "y": 4
+      },
+      {
+        "phase": "evening",
+        "map": "borin_smith",
+        "x": 6,
+        "y": 4
+      },
+      {
+        "phase": "night",
+        "map": "borin_smith",
+        "x": 6,
+        "y": 4
+      }
+    ]
+  },
+  {
+    "id": "celine",
+    "name": "Селин",
+    "role": "librarian",
+    "roleRu": "Библиотекарь",
+    "look": "celine",
+    "dialogueId": "celine_main",
+    "relationshipEnabled": true,
+    "desc": "Хранительница магической библиотеки. Знает, где стоит каждая книга — и каждая тайна.",
+    "schedule": [
+      {
+        "phase": "morning",
+        "map": "academy_hall",
+        "x": 23,
+        "y": 6
+      },
+      {
+        "phase": "day",
+        "map": "academy_hall",
+        "x": 23,
+        "y": 6
+      },
+      {
+        "phase": "evening",
+        "map": "academy_hall",
+        "x": 23,
+        "y": 6
+      },
+      {
+        "phase": "night",
+        "map": "academy_hall",
+        "x": 23,
+        "y": 6
+      }
+    ]
+  },
+  {
+    "id": "kael",
+    "name": "Каэль",
+    "role": "adventurer",
+    "roleRu": "Приключенец ранга E",
+    "look": "kael",
+    "dialogueId": "kael_main",
+    "relationshipEnabled": true,
+    "desc": "Молодой приключенец с белыми вихрами и амбициями размером с Люменхольм. Считает вас конкурентом. Пока.",
+    "schedule": [
+      {
+        "phase": "morning",
+        "map": "guild_hall",
+        "x": 16,
+        "y": 7
+      },
+      {
+        "phase": "day",
+        "map": "academy_yard",
+        "x": 16,
+        "y": 12
+      },
+      {
+        "phase": "evening",
+        "map": "lumen_plaza",
+        "x": 28,
+        "y": 20
+      },
+      {
+        "phase": "night",
+        "map": "guild_hall",
+        "x": 16,
+        "y": 7
+      }
+    ]
+  },
+  {
+    "id": "guard1",
+    "name": "Стражник Хью",
+    "role": "guard",
+    "roleRu": "Городская стража",
+    "look": "guard",
+    "dialogueId": "guard_main",
+    "relationshipEnabled": false,
+    "desc": "Патрулирует площадь. Считает, что лучшая защита города — вовремя закрытые ворота.",
+    "schedule": [
+      {
+        "phase": "morning",
+        "map": "lumen_plaza",
+        "x": 12,
+        "y": 12
+      },
+      {
+        "phase": "day",
+        "map": "lumen_plaza",
+        "x": 12,
+        "y": 12
+      },
+      {
+        "phase": "evening",
+        "map": "lumen_plaza",
+        "x": 23,
+        "y": 31
+      },
+      {
+        "phase": "night",
+        "map": "lumen_plaza",
+        "x": 23,
+        "y": 31
+      }
+    ],
+    "patrol": {
+      "points": [
+        [
+          12,
+          12
+        ],
+        [
+          35,
+          12
+        ],
+        [
+          35,
+          24
+        ],
+        [
+          12,
+          24
+        ]
+      ],
+      "speed": 34
+    }
+  },
+  {
+    "id": "guard2",
+    "name": "Стражник Бран",
+    "role": "guard",
+    "roleRu": "Городская стража",
+    "look": "guard",
+    "dialogueId": "guard_main",
+    "relationshipEnabled": false,
+    "desc": "Напарник Хью. Немногословен.",
+    "schedule": [
+      {
+        "phase": "morning",
+        "map": "lumen_plaza",
+        "x": 35,
+        "y": 24
+      },
+      {
+        "phase": "day",
+        "map": "lumen_plaza",
+        "x": 35,
+        "y": 24
+      },
+      {
+        "phase": "evening",
+        "map": "lumen_plaza",
+        "x": 24,
+        "y": 31
+      },
+      {
+        "phase": "night",
+        "map": "lumen_plaza",
+        "x": 24,
+        "y": 31
+      }
+    ],
+    "patrol": {
+      "points": [
+        [
+          35,
+          24
+        ],
+        [
+          12,
+          24
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          35,
+          12
+        ]
+      ],
+      "speed": 34
+    }
+  },
+  {
+    "id": "student_tom",
+    "name": "Том",
+    "role": "student",
+    "roleRu": "Студент",
+    "look": "student_m",
+    "dialogueId": "student_main",
+    "relationshipEnabled": false,
+    "desc": "Вечно опаздывает на занятия. Зато знает все сплетни академии.",
+    "schedule": [
+      {
+        "phase": "morning",
+        "map": "academy_yard",
+        "x": 8,
+        "y": 10
+      },
+      {
+        "phase": "day",
+        "map": "academy_hall",
+        "x": 8,
+        "y": 8
+      },
+      {
+        "phase": "evening",
+        "map": "lumen_plaza",
+        "x": 20,
+        "y": 14
+      },
+      {
+        "phase": "night",
+        "map": "academy_hall",
+        "x": 4,
+        "y": 18
+      }
+    ]
+  },
+  {
+    "id": "student_lia",
+    "name": "Лия",
+    "role": "student",
+    "roleRu": "Студентка",
+    "look": "student_f",
+    "dialogueId": "student_main",
+    "relationshipEnabled": false,
+    "desc": "Отличница по магической теории. Мечтает попасть в экспедицию к разломам.",
+    "schedule": [
+      {
+        "phase": "morning",
+        "map": "academy_hall",
+        "x": 9,
+        "y": 9
+      },
+      {
+        "phase": "day",
+        "map": "academy_yard",
+        "x": 18,
+        "y": 10
+      },
+      {
+        "phase": "evening",
+        "map": "lumen_plaza",
+        "x": 27,
+        "y": 16
+      },
+      {
+        "phase": "night",
+        "map": "academy_hall",
+        "x": 6,
+        "y": 18
+      }
+    ]
+  },
+  {
+    "id": "villager_otto",
+    "name": "Отто",
+    "role": "villager",
+    "roleRu": "Торговец овощами",
+    "look": "villager_m",
+    "dialogueId": "villager_main",
+    "relationshipEnabled": false,
+    "desc": "Продаёт репу и морковь у рыночных рядов. Уверен, что магия — это хорошо, но репа надёжнее.",
+    "schedule": [
+      {
+        "phase": "morning",
+        "map": "lumen_plaza",
+        "x": 15,
+        "y": 13
+      },
+      {
+        "phase": "day",
+        "map": "lumen_plaza",
+        "x": 14,
+        "y": 20
+      },
+      {
+        "phase": "evening",
+        "map": "lumen_plaza",
+        "x": 31,
+        "y": 25
+      },
+      {
+        "phase": "night",
+        "map": "lumen_plaza",
+        "x": 33,
+        "y": 25
+      }
+    ]
+  },
+  {
+    "id": "villager_greta",
+    "name": "Грета",
+    "role": "villager",
+    "roleRu": "Портниха",
+    "look": "villager_f",
+    "dialogueId": "villager_main",
+    "relationshipEnabled": false,
+    "desc": "Шьёт мантии для академии. Слышала, что в лесу снова стало тихо. Слишком тихо.",
+    "schedule": [
+      {
+        "phase": "morning",
+        "map": "lumen_plaza",
+        "x": 16,
+        "y": 12
+      },
+      {
+        "phase": "day",
+        "map": "lumen_plaza",
+        "x": 31,
+        "y": 22
+      },
+      {
+        "phase": "evening",
+        "map": "lumen_plaza",
+        "x": 32,
+        "y": 25
+      },
+      {
+        "phase": "night",
+        "map": "lumen_plaza",
+        "x": 32,
+        "y": 25
+      }
+    ]
+  },
+  {
+    "id": "traveler",
+    "name": "Странник в капюшоне",
+    "role": "traveler",
+    "roleRu": "Путешественник",
+    "look": "traveler",
+    "dialogueId": "traveler_main",
+    "relationshipEnabled": false,
+    "desc": "Появляется на площади по вечерам. Никто не видел его лица.",
+    "schedule": [
+      {
+        "phase": "morning",
+        "map": null
+      },
+      {
+        "phase": "day",
+        "map": null
+      },
+      {
+        "phase": "evening",
+        "map": "lumen_plaza",
+        "x": 23,
+        "y": 28
+      },
+      {
+        "phase": "night",
+        "map": "lumen_plaza",
+        "x": 23,
+        "y": 28
+      }
+    ]
+  }
+]

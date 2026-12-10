@@ -1,0 +1,8 @@
+[
+  {"id":"lumen","name":"Люменхольм","desc":"Город магов и приключенцев. Здесь начинается ваш путь.","locations":["lumen_plaza","academy_hall","academy_yard","guild_hall","neris_shop","borin_smith"],"x":30,"y":52},
+  {"id":"forest","name":"Шепчущий лес","desc":"Лес к югу от города. Светолист, звери и странная магия.","locations":["forest_outskirts"],"x":52,"y":72},
+  {"id":"catacombs","name":"Старые катакомбы","desc":"Подземелье под лесом. Три уровня и что-то живое в глубине.","locations":["catacombs_1","catacombs_2","boss_room"],"x":70,"y":84},
+  {"id":"mountains","name":"Горный хребет","desc":"Закрыто. Экспедиции гильдии ещё не вернулись.","locations":[],"x":78,"y":30,"locked":true},
+  {"id":"snow","name":"Снежные земли","desc":"Закрыто. Глава II.","locations":[],"x":60,"y":10,"locked":true},
+  {"id":"desert","name":"Пустыня Зар","desc":"Закрыто. Глава III.","locations":[],"x":14,"y":80,"locked":true}
+]

@@ -1,0 +1,23 @@
+{
+  "xpBase": 40, "xpPow": 1.35, "maxLevel": 50, "statPointsPerLevel": 3,
+  "baseStats": {"hp":100,"mp":40,"atk":8,"matk":10,"def":3,"mdef":2,"spd":90,"crit":5,"luck":5},
+  "growth": {"hp":12,"mp":5,"atk":2,"matk":2,"def":1,"mdef":1,"spd":1},
+  "allocation": {
+    "vit": {"hp":6}, "int": {"matk":2,"mp":3}, "str": {"atk":2},
+    "agi": {"spd":3,"crit":0.5}, "luk": {"luck":2,"crit":0.3}
+  },
+  "allocationRu": {"vit":"Живучесть","int":"Интеллект","str":"Сила","agi":"Ловкость","luk":"Удача"},
+  "specs": {
+    "elementalist": {"name":"Адепт стихий","icon":"🔮","desc":"Упор на магию: больше маны и магической атаки.","bonus":{"matk":3,"mp":10}},
+    "blade": {"name":"Ученик клинка","icon":"⚔️","desc":"Упор на ближний бой: больше здоровья и атаки.","bonus":{"atk":3,"hp":15}},
+    "seeker": {"name":"Искатель","icon":"🧭","desc":"Скорость, крит и удача — для тех, кто живёт находками.","bonus":{"spd":10,"crit":3,"luck":3}}
+  },
+  "ranks": {
+    "E": {"name":"Новичок","next":"D","req":{"quests":6,"guildPoints":30,"flag":"root_guardian_dead"}},
+    "D": {"name":"Начинающий приключенец","next":"C","req":{"quests":14,"guildPoints":90,"flag":"chapter2_boss"}},
+    "C": {"name":"Опытный участник","next":"B","req":{"quests":24,"guildPoints":180}},
+    "B": {"name":"Профессионал","next":"A","req":{"quests":36,"guildPoints":300}},
+    "A": {"name":"Элитный приключенец","next":"S","req":{"quests":50,"guildPoints":500}},
+    "S": {"name":"Легенда гильдии","next":null,"req":{}}
+  }
+}

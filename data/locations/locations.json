@@ -1,0 +1,12 @@
+{
+  "lumen_plaza": {"name":"Люменхольм · Площадь","short":"Площадь","type":"city","map":"lumen_plaza","music":"city","region":"lumen","safe":true,"ambient":"dust","exits":[{"to":"academy_hall"},{"to":"guild_hall"},{"to":"neris_shop"},{"to":"borin_smith"},{"to":"forest_outskirts"}]},
+  "academy_hall": {"name":"Академия Астра · Корпус","short":"Академия","type":"interior","map":"academy_hall","music":"academy","region":"lumen","safe":true,"ambient":"dust","exits":[{"to":"lumen_plaza"},{"to":"academy_yard"}]},
+  "academy_yard": {"name":"Академия Астра · Двор","short":"Тренировочный двор","type":"exterior","map":"academy_yard","music":"academy","region":"lumen","safe":true,"ambient":"leaves","exits":[{"to":"academy_hall"}]},
+  "guild_hall": {"name":"Гильдия приключенцев","short":"Гильдия","type":"interior","map":"guild_hall","music":"city","region":"lumen","safe":true,"ambient":"dust","exits":[{"to":"lumen_plaza"}]},
+  "neris_shop": {"name":"Лавка Нерис","short":"Лавка алхимика","type":"interior","map":"neris_shop","music":"city","region":"lumen","safe":true,"ambient":"dust","exits":[{"to":"lumen_plaza"}]},
+  "borin_smith": {"name":"Кузница Борина","short":"Кузница","type":"interior","map":"borin_smith","music":"city","region":"lumen","safe":true,"ambient":"dust","exits":[{"to":"lumen_plaza"}]},
+  "forest_outskirts": {"name":"Шепчущий лес · Опушка","short":"Шепчущий лес","type":"forest","map":"forest_outskirts","music":"forest","region":"forest","safe":false,"ambient":"leaves","exits":[{"to":"lumen_plaza"},{"to":"catacombs_1"}]},
+  "catacombs_1": {"name":"Старые катакомбы · I","short":"Катакомбы I","type":"dungeon","map":"catacombs_1","music":"dungeon","region":"catacombs","safe":false,"ambient":"dust","exits":[{"to":"forest_outskirts"},{"to":"catacombs_2"}]},
+  "catacombs_2": {"name":"Старые катакомбы · II","short":"Катакомбы II","type":"dungeon","map":"catacombs_2","music":"dungeon","region":"catacombs","safe":false,"ambient":"dust","exits":[{"to":"catacombs_1"},{"to":"boss_room"}]},
+  "boss_room": {"name":"Катакомбы · Сердце рощи","short":"Сердце рощи","type":"boss","map":"boss_room","music":"boss","region":"catacombs","safe":false,"ambient":"dust","exits":[{"to":"catacombs_2"}]}
+}

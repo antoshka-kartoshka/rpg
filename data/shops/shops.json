@@ -1,0 +1,24 @@
+[
+  {"id":"neris","name":"Лавка Нерис","npc":"neris","stock":[
+    {"itemId":"potion_hp_small","price":25},
+    {"itemId":"potion_mp_small","price":20},
+    {"itemId":"antidote","price":30},
+    {"itemId":"elixir_def","price":60},
+    {"itemId":"potion_hp_mid","price":70,"minRank":"D"},
+    {"itemId":"elixir_atk","price":60,"minRank":"D"}
+  ]},
+  {"id":"borin","name":"Кузница Борина","npc":"borin","stock":[
+    {"itemId":"novice_wand","price":60},
+    {"itemId":"iron_sword","price":120},
+    {"itemId":"cloth_robe","price":70},
+    {"itemId":"leather_vest","price":90},
+    {"itemId":"student_boots","price":50},
+    {"itemId":"ember_focus","price":150,"minRank":"D"}
+  ]},
+  {"id":"guild_supplier","name":"Гильдейский снабженец","npc":"roderick","stock":[
+    {"itemId":"potion_hp_small","price":25},
+    {"itemId":"antidote","price":30},
+    {"itemId":"apprentice_staff","price":140,"minRank":"D"},
+    {"itemId":"guardian_charm","price":200,"minRank":"D"}
+  ]}
+]
